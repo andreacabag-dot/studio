@@ -50,15 +50,15 @@ export function HeroSection() {
             <div className="space-y-6 w-full max-w-md">
                 <div className="flex items-center gap-4">
                   <Mail className="h-6 w-6 text-accent" />
-                  <span className="text-lg text-foreground">jane.doe@example.com</span>
+                  <span className="text-lg text-foreground">andreacabag@gmail.com</span>
                 </div>
                 <div className="flex items-center gap-4">
                   <Phone className="h-6 w-6 text-accent" />
-                  <span className="text-lg text-foreground">+1 (234) 567-890</span>
+                  <span className="text-lg text-foreground">09461326907</span>
                 </div>
                 <div className="flex items-center gap-4">
                   <MapPin className="h-6 w-6 text-accent" />
-                  <span className="text-lg text-foreground">San Francisco, CA</span>
+                  <span className="text-lg text-foreground">P-6 Salvacion, San Agustin, Surigao del Sur</span>
                 </div>
                 <div className="flex items-center gap-4">
                   <Github className="h-6 w-6 text-accent" />
