@@ -3,7 +3,7 @@ import './globals.css';
 import { Toaster } from "@/components/ui/toaster"
 
 export const metadata: Metadata = {
-  title: 'My Portfolio',
+  title: 'Andrea Paulyn C. Ronquillo - Portfolio',
   description: 'A personal portfolio to showcase skills and projects.',
 };
 

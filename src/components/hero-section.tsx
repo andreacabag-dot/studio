@@ -1,7 +1,7 @@
 import Image from 'next/image';
 import { Button } from '@/components/ui/button';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
-import { Mail, Phone, MapPin, Download, Github, Linkedin } from 'lucide-react';
+import { Mail, Phone, MapPin, Download, Github } from 'lucide-react';
 import Link from 'next/link';
 
 export function HeroSection() {
@@ -23,13 +23,13 @@ export function HeroSection() {
             />
             <div className="space-y-2">
               <h1 className="text-4xl font-bold tracking-tighter sm:text-5xl xl:text-6xl/none font-headline">
-                Jane Doe
+                Andrea Paulyn C. Ronquillo
               </h1>
               <p className="text-xl text-primary font-semibold">
-                Full-Stack Developer
+                Computer Science Student
               </p>
               <p className="max-w-[600px] text-muted-foreground md:text-lg">
-                A passionate developer with a knack for creating elegant and efficient solutions. Currently seeking opportunities to contribute to exciting projects and grow as a professional.
+                A dedicated Computer Science student with a passion for technology and innovation. Eager to apply my skills to real-world challenges and contribute to impactful projects.
               </p>
             </div>
             <div className="flex flex-col sm:flex-row gap-4">
@@ -39,7 +39,7 @@ export function HeroSection() {
                 </Link>
               </Button>
               <Button size="lg" variant="secondary" asChild>
-                <a href="/resume.pdf" download="Jane-Doe-Resume.pdf">
+                <a href="/resume.pdf" download="Andrea-Paulyn-C-Ronquillo-Resume.pdf">
                   <Download className="mr-2 h-5 w-5" />
                   Download Resume
                 </a>
@@ -64,12 +64,6 @@ export function HeroSection() {
                   <Github className="h-6 w-6 text-accent" />
                   <Link href="https://github.com/janedoe" target="_blank" rel="noopener noreferrer" className="text-lg text-foreground hover:underline">
                     github.com/janedoe
-                  </Link>
-                </div>
-                <div className="flex items-center gap-4">
-                  <Linkedin className="h-6 w-6 text-accent" />
-                  <Link href="https://linkedin.com/in/janedoe" target="_blank" rel="noopener noreferrer" className="text-lg text-foreground hover:underline">
-                    linkedin.com/in/janedoe
                   </Link>
                 </div>
             </div>
