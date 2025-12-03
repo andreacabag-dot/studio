@@ -8,7 +8,7 @@ export function HeroSection() {
   const profileImage = PlaceHolderImages.find(p => p.id === 'profile-picture');
 
   return (
-    <section id="hero" className="w-full pt-20 md:pt-32 bg-card">
+    <section id="hero" className="w-full py-20 md:py-32 bg-card">
       <div className="container mx-auto px-4 md:px-6">
         <div className="grid gap-10 lg:grid-cols-2">
           <div className="flex flex-col items-center text-center lg:items-start lg:text-left space-y-6">
@@ -33,11 +33,6 @@ export function HeroSection() {
               </p>
             </div>
             <div className="flex flex-col sm:flex-row gap-4">
-              <Button size="lg" asChild>
-                <a href="mailto:andreacabag@gmail.com">
-                  Contact Me
-                </a>
-              </Button>
               <Button size="lg" variant="secondary" asChild>
                 <a href="/resume.pdf" download="Andrea-Paulyn-C-Ronquillo-Resume.pdf">
                   <Download className="mr-2 h-5 w-5" />
