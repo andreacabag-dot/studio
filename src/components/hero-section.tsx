@@ -1,11 +1,9 @@
 import Image from 'next/image';
 import { Button } from '@/components/ui/button';
-import { PlaceHolderImages } from '@/lib/placeholder-images';
 import { Mail, Phone, MapPin, Download, Github } from 'lucide-react';
 import Link from 'next/link';
 
 export function HeroSection() {
-  const profileImage = PlaceHolderImages.find(p => p.id === 'profile-picture');
 
   return (
     <section id="hero" className="w-full py-20 md:py-32 bg-card">
@@ -13,12 +11,11 @@ export function HeroSection() {
         <div className="grid gap-10 lg:grid-cols-2">
           <div className="flex flex-col items-center text-center lg:items-start lg:text-left space-y-6">
             <Image
-              src={profileImage?.imageUrl ?? ''}
-              alt={profileImage?.description ?? 'Profile Picture'}
+              src="/images/andrea.jpeg"
+              alt="Andrea Paulyn C. Ronquillo"
               width={160}
               height={160}
               className="rounded-full object-cover"
-              data-ai-hint={profileImage?.imageHint}
               priority
             />
             <div className="space-y-2">
