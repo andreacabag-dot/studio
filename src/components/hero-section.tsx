@@ -31,7 +31,7 @@ export function HeroSection() {
             </div>
             <div className="flex flex-col sm:flex-row gap-4">
               <Button size="lg" variant="secondary" asChild>
-                <a href="/resume.pdf" download="Andrea-Paulyn-C-Ronquillo-Resume.pdf">
+                <a href="/images/resume/Andrea_resume.pdf" download="Andrea-Paulyn-C-Ronquillo-Resume.pdf">
                   <Download className="mr-2 h-5 w-5" />
                   Download Resume
                 </a>
