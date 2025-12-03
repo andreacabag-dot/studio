@@ -57,8 +57,8 @@ export function HeroSection() {
                 </div>
                 <div className="flex items-center gap-4">
                   <Github className="h-6 w-6 text-accent" />
-                  <Link href="https://github.com/janedoe" target="_blank" rel="noopener noreferrer" className="text-lg text-foreground hover:underline">
-                    github.com/janedoe
+                  <Link href="https://github.com/andreacabag" target="_blank" rel="noopener noreferrer" className="text-lg text-foreground hover:underline">
+                    github.com/andreacabag
                   </Link>
                 </div>
             </div>
